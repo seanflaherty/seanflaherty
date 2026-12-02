@@ -65,7 +65,7 @@ My current engineering focus is centered on building robust, scalable backend se
 ## 🎓 Education
 
 * **The George Washington University - School of Business** | Washington, DC
-  **Bachelor of Science (B.S.)** | 1984 – 1989
+  **Bachelor of Science (B.S.)**
 
 ---
 
